@@ -1,1 +1,1 @@
-Welcome to the scubamuc.github.io wiki!
+Welcome to SCUBA's personal GitHub wiki!
