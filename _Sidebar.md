@@ -1,3 +1,5 @@
+# [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
+
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki)
 
 * [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
