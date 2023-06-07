@@ -3,7 +3,7 @@
 
 ## Qickstart
 
-* Install Nextcloud-snap
+* ### Install Nextcloud-snap
 
 * [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
