@@ -10,5 +10,5 @@
 
 * [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
-* [**OCC Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC,-management-console)
+* [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC,-management-console)
 
