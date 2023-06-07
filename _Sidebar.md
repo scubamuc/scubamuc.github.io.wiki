@@ -8,7 +8,7 @@
 
 ### [Managing cron](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
 
-### [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--LetsEncrypt_wiki.md)
+### [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
 ### [OCC Management console](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--nextcloud.occ.md)
 
