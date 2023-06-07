@@ -4,7 +4,7 @@
 
 ### [Managing logs](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
 
-### [Managing services](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--services.md)
+### [Managing services](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
 
 ### [Managing cron](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--managing_cron.md)
 
