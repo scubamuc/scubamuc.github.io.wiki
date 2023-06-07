@@ -1,6 +1,6 @@
 # Nextcloud-snap wiki
 
-### [Managing Nextcloud-snap with Snap](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
+### [Using Snap](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
 ### [Managing logs](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
 
