@@ -1,1 +1,1 @@
-# test sidebar
+# [Welcome to SCUBA's personal Nextcloud-snap wiki!](https://github.com/scubamuc/scubamuc.github.io/wiki#welcome-to-scubas-personal-nextcloud-snap-wiki)
