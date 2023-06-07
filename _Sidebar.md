@@ -1,6 +1,10 @@
 
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
+## Install
+
+## Manage
+
 * [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
 * [**Managing logs**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
