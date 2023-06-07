@@ -1,13 +1,13 @@
 
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
-## Install
+## Install Nextcloud-snap
 
 ### Lets Encrypt
 
 * [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
-## Manage
+## Manage Nextcloud-snap
 
 * [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
