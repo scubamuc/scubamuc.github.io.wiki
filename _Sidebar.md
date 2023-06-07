@@ -27,7 +27,7 @@
 
 ## Troubleshooting
 
-## Known issues with 3rd party apps
+## 3rd party apps
 
 ## Getting help
 
