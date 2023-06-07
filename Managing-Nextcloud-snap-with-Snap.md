@@ -20,9 +20,6 @@ also
 snap <command> <option> --help
 ```
 
-----
-# Managing Nextcloud-snap with Snap
-
 **Documentation and further reading:**
 
 + [Introduction to snaps](https://ubuntu.com/core/services/guide/snaps-intro)
