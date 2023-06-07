@@ -5,9 +5,12 @@
 
 * ### Hardware requirements
 
-* ### Ubuntu is the only supported OS
+* ### OS requirements
 
 * ### Install Nextcloud-snap
+
+* ### Lets Encrypt
+** ### SSL Options
 
 * [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
