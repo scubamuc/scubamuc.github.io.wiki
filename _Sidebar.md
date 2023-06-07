@@ -9,8 +9,7 @@
 
 * ### Install Nextcloud-snap
 
-* ### Lets Encrypt
- * ### SSL Options
+> * ### Lets Encrypt
 
 ## Manage Nextcloud-snap
 
