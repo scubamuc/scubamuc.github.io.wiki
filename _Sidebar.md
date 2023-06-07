@@ -1,4 +1,3 @@
-# [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
 
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
@@ -13,4 +12,6 @@
 * [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
+
+# [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
 
