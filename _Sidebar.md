@@ -17,5 +17,5 @@
 
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
 
-# [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
+# FAQ's
 
