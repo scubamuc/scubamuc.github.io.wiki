@@ -10,9 +10,7 @@
 * ### Install Nextcloud-snap
 
 * ### Lets Encrypt
-** ### SSL Options
-
-* [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+* ### SSL Options
 
 ## Manage Nextcloud-snap
 
@@ -25,6 +23,8 @@
 * [**Managing cron**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
 
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
+
+* [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
 ## How-to's
 
