@@ -1,7 +1,7 @@
 
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
-## Qickstart
+## Install Nextcloud-snap
 
 * ### Hardware requirements
 
