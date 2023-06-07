@@ -9,8 +9,6 @@
 
 * ### Install Nextcloud-snap
 
-* ### Lets Encrypt
-
 ## Manage Nextcloud-snap
 
 * [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
