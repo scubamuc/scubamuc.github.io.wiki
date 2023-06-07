@@ -3,6 +3,10 @@
 
 ## Qickstart
 
+* ### Hardware requirements
+
+* ### Ubuntu is the only supported OS
+
 * ### Install Nextcloud-snap
 
 * [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
