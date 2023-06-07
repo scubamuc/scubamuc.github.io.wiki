@@ -61,7 +61,7 @@ Confirm the new password:
 Successfully reset password for USERNAME
 ```
 
-### Reset Admin Password
+### Reset admin password
 ```
 $ sudo nextcloud.occ user:resetpassword admin
 ```
