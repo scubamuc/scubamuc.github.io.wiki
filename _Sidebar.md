@@ -6,7 +6,7 @@
 
 ### [Managing services](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
 
-### [Managing cron](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--managing_cron.md)
+### [Managing cron](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
 
 ### [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--LetsEncrypt_wiki.md)
 
