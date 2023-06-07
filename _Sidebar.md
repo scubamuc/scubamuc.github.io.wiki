@@ -21,9 +21,11 @@
 
 ## How-to's
 
-----
+## FAQ's
 
-# FAQ's
+## Troubleshooting
+
+## Getting help
 
 
 
