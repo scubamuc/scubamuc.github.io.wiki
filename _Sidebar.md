@@ -1,1 +1,1 @@
-# SCUBA's personal Nextcloud-snap wiki!
+# Nextcloud-snap wiki!
