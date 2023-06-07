@@ -1,1 +1,1 @@
-# FAQ's
+# SCUBA's personal Nextcloud-snap wiki!
