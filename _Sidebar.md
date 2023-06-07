@@ -1,14 +1,14 @@
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki)
 
-* [Using Snap](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
+* [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
-* [Managing logs](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
+* [**Managing logs**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
 
-* [Managing services](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
+* [**Managing services**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
 
-* [Managing cron](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
+* [**Managing cron**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
 
-* [Lets Encrypt](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+* [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
-* [OCC Management console](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC,-management-console)
+* [**OCC Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC,-management-console)
 
