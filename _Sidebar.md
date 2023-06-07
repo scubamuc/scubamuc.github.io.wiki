@@ -9,7 +9,7 @@
 
 * ### Install Nextcloud-snap
 
-> * ### Lets Encrypt
+* ### Lets Encrypt
 
 ## Manage Nextcloud-snap
 
@@ -30,6 +30,8 @@
 ## FAQ's
 
 ## Troubleshooting
+
+## Known issues with 3rd party apps
 
 ## Getting help
 
