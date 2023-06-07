@@ -3,6 +3,10 @@
 
 ## Install
 
+### Lets Encrypt
+
+* [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+
 ## Manage
 
 * [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
@@ -12,8 +16,6 @@
 * [**Managing services**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
 
 * [**Managing cron**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
-
-* [**Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
 
