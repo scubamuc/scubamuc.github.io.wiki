@@ -19,9 +19,9 @@
 
 * [**Managing cron**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
 
-* [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
-
 * [**Managing Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+
+* [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
 
 ## FAQ's
 
