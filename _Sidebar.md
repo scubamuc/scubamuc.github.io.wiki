@@ -8,6 +8,7 @@
 * ### OS requirements
 
 * ### Install Nextcloud-snap
+----
 
 ## Manage Nextcloud-snap
 
@@ -22,16 +23,22 @@
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
 
 * [**Managing Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+----
 
 ## How-to's
+----
 
 ## FAQ's
+----
 
 ## Troubleshooting
+----
 
 ## Known issues with 3rd party apps
+----
 
 ## Getting help
+----
 
 
 
