@@ -23,8 +23,6 @@
 
 * [**Managing Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
 
-## How-to's
-
 ## FAQ's
 
 ## Troubleshooting
