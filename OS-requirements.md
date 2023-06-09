@@ -6,4 +6,4 @@ Since Snap is Ubuntu-centric, its no secret that Nextcloud-snap was designed to 
 
 Download
 * [Ubuntu Server](https://ubuntu.com/download/server) for most hardware
-* [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi's
+* [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
