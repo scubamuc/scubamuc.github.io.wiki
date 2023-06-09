@@ -1,12 +1,16 @@
 # Getting Help
 
-## take a deep breath, relax and review what you are trying to do and what you've done so far... 
+if you've come this far, then you're on the right track!
+
+**take a deep breath, relax and review what you are trying to do and what you've done so far...**
+ 
 * recollect your steps taken 
 * list your steps one by one 
 * compare and see if you've missed anything
-* collect your thoughts and write down unanswered questions 
-* now post a request using the issue template
-  * get your logs
-  * get your facts
-  * fill the gaps
+  * read the docs
+  * check the [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
+  * check if similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been posted already
+* formulate clear concise questions 
+* get your logs
 
+[**create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) 
