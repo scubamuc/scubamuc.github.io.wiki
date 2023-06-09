@@ -20,7 +20,7 @@ Example:
 
 ## View service-logs for Nextcloud-snap
 
-`sudo snap logs $SNAPNAME.$SERVICENAME`
+`sudo snap logs $SNAPNAME.$SERVICE`
 
 Example:
 
