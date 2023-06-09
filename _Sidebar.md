@@ -23,7 +23,7 @@
 
 * [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
 
-* [**Export & import**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore))
+* [**Export & import / Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
 
 * [**Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
 
