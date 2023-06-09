@@ -14,3 +14,5 @@ sudo snap install nextcloud
 ```
 
 **That's it, you're done!**
+
+Now you can configure Nextcloud and regain control over your data.
