@@ -6,7 +6,7 @@
 * compare and see if you've missed anything
 * collect your thoughts and write down unanswered questions 
 * now post a request using the issue template
-* * get your logs
-* * get your facts
-* * fill the gaps
+  * get your logs
+  * get your facts
+  * fill the gaps
 
