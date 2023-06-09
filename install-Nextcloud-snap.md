@@ -7,7 +7,7 @@ However Snap will be pre-installed on the latest Ubuntu versions.
 
 ### Installation procedure
 
-#### 2. Install Nextcloud-snap
+#### 1. Install Nextcloud-snap
 type the following in your terminal:
 ```
 sudo snap install nextcloud
