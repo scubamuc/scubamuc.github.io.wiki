@@ -10,7 +10,7 @@ if you've come this far, then you're on the right track!
   * check your [configuration](https://github.com/scubamuc/scubamuc.github.io/wiki/configure-Nextcloud-snap)
   * consult the [Wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
   * check the [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
-  * check if similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been posted already
+  * check if similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been reported already
 * formulate clear concise questions 
 * [**get your logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
 * [**create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) 
