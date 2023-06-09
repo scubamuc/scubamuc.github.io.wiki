@@ -9,6 +9,8 @@
 
 * ### Install Nextcloud-snap
 
+* ### Configure Nextcloud-snap
+
 ## Manage Nextcloud-snap
 
 * [**Managing Nextcloud-snap with Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
