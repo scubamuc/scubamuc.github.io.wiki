@@ -1,5 +1,15 @@
 <h1 align="center">Welcome Nextcloud-snap wiki!</h1>
 
+## Nextcloud-snap
+
+* ### Hardware requirements
+
+* ### OS requirements
+
+* ### Install Nextcloud-snap
+
+* ### Configure Nextcloud-snap
+
 ## Manage Nextcloud-snap
 
 * [**Managing Nextcloud-snap with Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
