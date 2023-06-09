@@ -11,7 +11,7 @@
 
 ## Manage Nextcloud-snap
 
-* [**Using Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
+* [**Managing Nextcloud-snap with Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
 * [**Managing logs**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
 
