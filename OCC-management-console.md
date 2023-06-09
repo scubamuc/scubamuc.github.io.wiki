@@ -8,8 +8,11 @@
 ```
 $ sudo nextcloud.occ
 ```
-> @kyrofa 
-> Some systems don't add /snap/bin to the PATH. Try `sudo /snap/bin/nextcloud.occ`
+> **Tip:** from @kyrofa 
+>
+> Some systems don't add /snap/bin to the PATH. Try 
+>
+> ```sudo /snap/bin/nextcloud.occ```
 
 ### Nextcloud management console help
 
@@ -27,7 +30,7 @@ $ sudo nextcloud.occ status
 $ sudo nextcloud.occ list
 ```
 
-### View apps in Nexcloud
+### View apps in Nextcloud
 
 ```
 $ sudo nextcloud.occ app:list
