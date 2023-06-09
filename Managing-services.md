@@ -64,7 +64,7 @@ Example:
 
 ## Restart Nextcloud-snap service
 
-`sudo snap restart $SERVICE`
+`sudo snap restart $SNAPNAME.$SERVICE`
 
 Example:
 
@@ -72,7 +72,7 @@ Example:
 
 ## Stop Nextcloud-snap service
 
-`sudo snap stop $SERVICE`
+`sudo snap stop $SNAPNAME.$SERVICE`
 
 Example:
 
@@ -80,7 +80,7 @@ Example:
 
 ## Disable Nextcloud-snap service
 
-`sudo snap stop --disable $SERVICE`
+`sudo snap stop --disable $SNAPNAME.$SERVICE`
 
 Example:
 
@@ -88,7 +88,7 @@ Example:
 
 ## Enable Nextcloud-snap service
 
-`sudo snap start --enable $SERVICE`
+`sudo snap start --enable $SNAPNAME.$SERVICE`
 
 Example:
 
