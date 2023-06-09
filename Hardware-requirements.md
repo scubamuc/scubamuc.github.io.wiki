@@ -4,4 +4,6 @@ The folks at Ubuntu have made it really easy to [install Ubuntu](https://ubuntu.
 
 Whether you're planning to run your Nextcloud-snap on a bare metal server, a virtual server, a virtual machine, in a container or on a desktop PC, a notebook, a mini PC or on a single board computer like [Raspberry Pi](https://ubuntu.com/download/raspberry-pi), you'll be up and running in no time.
 
+See [OS requirements](https://github.com/scubamuc/scubamuc.github.io/wiki/OS-requirements)
+
 
