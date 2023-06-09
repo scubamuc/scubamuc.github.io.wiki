@@ -1,9 +1,6 @@
 # Managing Nextcloud-snap services
 
 <https://snapcraft.io/docs/service-management>
-
-[Nextcloud-snap logs](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--logs.md)
-
 ---
 
 ## View Nextcloud-snap processes in htop
