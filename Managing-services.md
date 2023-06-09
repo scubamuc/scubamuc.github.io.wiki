@@ -38,7 +38,7 @@ Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
 
 **View configuration with "get":**
 
-`sudo snap get nextcloud.$SERVICE-$SETTING`
+`sudo snap get $SNAPNAME.$SERVICE-$SETTING`
 
 Example:
 
@@ -46,7 +46,7 @@ Example:
 
 **Configure service with "set":**
 
-`sudo snap set nextcloud.$SERVICE.$SETTING=xxx`
+`sudo snap set $SNAPNAME.$SERVICE.$SETTING=xxx`
 
 Example:
 
