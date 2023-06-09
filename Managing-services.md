@@ -56,7 +56,7 @@ Example:
 
 ## Start Nextcloud-snap service
 
-`sudo snap start $SERVICE`
+`sudo snap start $SNAPNAME.$SERVICE`
 
 Example:
 
