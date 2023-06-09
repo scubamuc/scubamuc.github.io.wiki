@@ -1,14 +1,15 @@
-<h1 align="center">Welcome Nextcloud-snap wiki!</h1>
+
+# [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
 # Nextcloud-snap
 
-* ### Hardware requirements
+* ### [Hardware requirements](https://github.com/scubamuc/scubamuc.github.io/wiki/Hardware-requirements)
 
-* ### OS requirements
+* ### [OS requirements](https://github.com/scubamuc/scubamuc.github.io/wiki/OS-requirements)
 
-* ### Install Nextcloud-snap
+* ### [Install Nextcloud-snap](https://github.com/scubamuc/scubamuc.github.io/wiki/install-Nextcloud-snap)
 
-* ### Configure Nextcloud-snap
+* ### [Configure Nextcloud-snap](https://github.com/scubamuc/scubamuc.github.io/wiki/configure-Nextcloud-snap)
 
 ## Manage Nextcloud-snap
 
@@ -26,7 +27,7 @@
 
 * [**Export & import / Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
 
-### FAQ's
+### [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
 
 ### [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
 
