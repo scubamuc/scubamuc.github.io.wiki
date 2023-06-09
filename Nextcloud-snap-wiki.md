@@ -10,7 +10,7 @@
 
 * ### Configure Nextcloud-snap
 
-# Manage Nextcloud-snap
+## Manage Nextcloud-snap
 
 * [**Managing Nextcloud-snap with Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
 
@@ -26,8 +26,8 @@
 
 * [**Export & import / Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
 
-# FAQ's
+### FAQ's
 
-# [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+### [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
 
 ---
