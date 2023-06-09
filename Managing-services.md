@@ -64,7 +64,7 @@ Example:
 
 ## Restart Nextcloud-snap service
 
-`sudo snap start $SERVICE`
+`sudo snap restart $SERVICE`
 
 Example:
 
