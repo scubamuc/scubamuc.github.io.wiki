@@ -12,5 +12,4 @@ if you've come this far, then you're on the right track!
   * check if similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been posted already
 * formulate clear concise questions 
 * get your logs
-
-[**create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) 
+* [**create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) 
