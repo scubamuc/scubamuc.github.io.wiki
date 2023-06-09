@@ -1,7 +1,7 @@
 
 # [Nextcloud-snap wiki](https://github.com/scubamuc/scubamuc.github.io/wiki/Nextcloud-snap-wiki)
 
-## Install Nextcloud-snap
+## Nextcloud-snap
 
 * ### Hardware requirements
 
