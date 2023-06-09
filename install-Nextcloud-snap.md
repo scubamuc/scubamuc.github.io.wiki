@@ -7,20 +7,6 @@ However Snap will be pre-installed on the latest Ubuntu versions.
 
 ### Installation procedure
 
-#### 1. Check if you have Snap installed
-type the following in your terminal:
-```
-which snap
-```
-You should see something like:
-```
-/usr/bin/snap
-```
-if not, then install Snap
-``` 
-sudo apt install snapd
-```
-
 #### 2. Install Nextcloud-snap
 type the following in your terminal:
 ```
