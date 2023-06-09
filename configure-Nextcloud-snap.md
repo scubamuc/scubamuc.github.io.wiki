@@ -5,17 +5,18 @@ After install, assuming you and the device on which it was installed are on the 
 Upon visiting the Nextcloud installation for the first time, you'll be prompted for an admin username and password. After you provide that information you'll be logged in and able to create users, install apps, and upload files.
 
 Note that this snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
-Removable media
+
+## Removable media
 
 Also note that the interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
 
-$ sudo snap connect nextcloud:removable-media
+`$ sudo snap connect nextcloud:removable-media`
 
-System monitoring
+## System monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
-$ sudo snap connect nextcloud:network-observe
+`$ sudo snap connect nextcloud:network-observe`
 
 
 ## Lets Encrypt
