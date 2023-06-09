@@ -1,11 +1,13 @@
-# Nextcloud-snap logs
+# Managing Nextcloud-snap logs
 
-## Viewing logs:
-`less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
-
-```
-sudo lnav /var/snap/nextcloud/common/nextcloud/data/nextcloud.log
-```
+> **Tipp:**
+> 
+> Viewing logs:
+> `less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
+>
+> ```
+> sudo lnav /var/snap/nextcloud/common/nextcloud/data/nextcloud.log
+> ```
 
 ## Nextcloud-snap log locations:
 ```
