@@ -20,10 +20,3 @@ The System application requires a bit more access to the system than the snap us
 
 
 ## Lets Encrypt
-
-## Reverse Proxy
-
-### HAProxy
-### Apache
-### NGINX
-### NGINX-Reverse-Proxy-Manager
