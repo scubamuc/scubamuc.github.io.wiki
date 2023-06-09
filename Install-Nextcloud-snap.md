@@ -1,9 +1,8 @@
 # Install Nextcloud-snap
 
-## [Snapstore](https://snapcraft.io/nextcloud)
-you'll find instructions on how to install Snap and Nextcloud-snap in the [Snapstore](https://snapcraft.io/nextcloud).
+![grafik](https://github.com/scubamuc/scubamuc.github.io/assets/54933878/494692d5-da29-4249-9307-32202ba760bd)
 
-However Snap will be pre-installed on the latest Ubuntu versions.
+You'll find instructions on how to install Snap and Nextcloud-snap in the [Snapstore](https://snapcraft.io/nextcloud). However Snap will be pre-installed on the latest Ubuntu versions.
 
 ### Installation procedure
 
