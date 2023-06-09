@@ -38,7 +38,7 @@ Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
 
 **View configuration with "get":**
 
-`sudo snap get nextcloud $SERVICE $SETTING`
+`sudo snap get nextcloud $SERVICE`
 
 Example:
 
