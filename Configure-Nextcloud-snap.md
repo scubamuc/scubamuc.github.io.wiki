@@ -21,7 +21,7 @@ The System application requires a bit more access to the system than the snap us
 ## Lets Encrypt 
 
 Enable LetsEncrypt for Nextcloud-snap:
-```
-sudo nextcloud.enable-https lets-encrypt
-```
+
+`$ sudo nextcloud.enable-https lets-encrypt`
+
 Enter email address and domain/subdomain to get your SSL certificate
