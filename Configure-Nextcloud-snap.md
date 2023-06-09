@@ -18,5 +18,10 @@ The System application requires a bit more access to the system than the snap us
 
 `$ sudo snap connect nextcloud:network-observe`
 
+## Lets Encrypt 
 
-## Lets Encrypt
+Enable LetsEncrypt for Nextcloud-snap:
+```
+sudo nextcloud.enable-https lets-encrypt
+```
+Enter email address and domain/subdomain
