@@ -1,6 +1,7 @@
 # Managing Nextcloud-snap services
 
 <https://snapcraft.io/docs/service-management>
+
 ---
 
 ## View Nextcloud-snap processes in htop
