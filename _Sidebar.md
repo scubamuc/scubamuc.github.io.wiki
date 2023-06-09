@@ -27,9 +27,7 @@
 
 ## FAQ's
 
-## Troubleshooting
-
-## Getting help
+## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
 
 
 
