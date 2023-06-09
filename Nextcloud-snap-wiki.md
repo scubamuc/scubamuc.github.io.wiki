@@ -1,10 +1,23 @@
 <h1 align="center">Welcome Nextcloud-snap wiki!</h1>
 
+## Manage Nextcloud-snap
 
-**Quicklinks**
-* [Official Nextcloud-snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
-* [Managing Nextcloud-snap with Snap](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--snap-management.md#managing-nextcloud-snap-with-snap)
-* [Nextcloud management console](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--nextcloud.occ.md)
-* [SCUBA's Nextcloud-snap wiki docs](https://github.com/scubamuc/scubamuc.github.io/tree/scubamuc/wiki-md)
+* [**Managing Nextcloud-snap with Snap**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Nextcloud-snap-with-Snap)
+
+* [**Managing logs**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-logs)
+
+* [**Managing services**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-services)
+
+* [**Managing cron**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-cron)
+
+* [**Managing Lets Encrypt**](https://github.com/scubamuc/scubamuc.github.io/wiki/Managing-Lets-Encrypt)
+
+* [**Management console**](https://github.com/scubamuc/scubamuc.github.io/wiki/OCC-management-console)
+
+* [**Export & import / Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
+
+## FAQ's
+
+## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
 
 ---
