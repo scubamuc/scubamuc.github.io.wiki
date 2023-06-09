@@ -7,3 +7,5 @@ Ubuntu's [Snap](https://snapcraft.io/about) is designed for [IoT](https://ubuntu
 Download
 * [Ubuntu Server](https://ubuntu.com/download/server) for most hardware
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
+
+See [Install Nextcloud-snap](https://github.com/scubamuc/scubamuc.github.io/wiki/install-Nextcloud-snap)
