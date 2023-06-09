@@ -170,7 +170,7 @@ sudo snap remove --purge nextcloud
 
 Be sure you want to remove Snap
 
-*This is final! All snaps, revisions, backups and settings will be removed* 
+**This is final! All snaps, revisions, backups and settings will be removed** 
 
 This will completely remove Snap including all installed enabled/disabled snaps and all revisions from your system 
 ```
