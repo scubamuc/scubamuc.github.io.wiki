@@ -27,7 +27,7 @@
 
 * [**Export & import / Backup & restore**](https://github.com/scubamuc/scubamuc.github.io/wiki/Export,-Import..Backup,-Restore)
 
-## FAQ's
+## [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
 
 ## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
 
