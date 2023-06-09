@@ -2,7 +2,7 @@
 
 if you've come this far, then you're on the right track!
 
-**take a deep breath, relax and review what you are trying to do and what you've done so far...**
+**take a deep breath, relax and review what you're trying to do and what you've done so far...**
  
 * recollect your steps taken 
 * list your steps one by one 
