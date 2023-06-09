@@ -3,3 +3,5 @@
 ## Snapstore
 
 ### Installation procedure
+
+#### Step by step
