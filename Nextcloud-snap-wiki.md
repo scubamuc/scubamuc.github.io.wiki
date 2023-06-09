@@ -1,5 +1,6 @@
+# Welcome to the Nextcloud-snap Wiki
 
-# Nextcloud-snap
+## Nextcloud-snap
 
 * [**Hardware requirements**](https://github.com/scubamuc/scubamuc.github.io/wiki/Hardware-requirements)
 
