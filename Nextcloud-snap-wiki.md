@@ -29,6 +29,6 @@
 
 ### [FAQ's](https://github.com/scubamuc/scubamuc.github.io/wiki/FAQ's)
 
-### [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+### [Getting help](https://github.com/scubamuc/scubamuc.github.io/wiki/Getting-help)
 
 ---
