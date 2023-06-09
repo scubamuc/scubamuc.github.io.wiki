@@ -34,7 +34,7 @@ Logs for Apache service: 'journalctl -u snap.nextcloud.apache.service'
 Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
 ```
 
-## Manage Nextcloud-snap service using "get" und "set" 
+## Manage Nextcloud-snap service using "get" and "set" 
 
 **View configuration with "get":**
 
