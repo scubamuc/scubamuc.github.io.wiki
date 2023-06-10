@@ -15,7 +15,6 @@ $ sudo nextcloud.occ
 > ```sudo /snap/bin/nextcloud.occ```
 
 ### Nextcloud management console help
-
 ```
 $ sudo nextcloud.occ --help
 ```
@@ -31,32 +30,31 @@ $ sudo nextcloud.occ list
 ```
 
 ### View apps in Nextcloud
-
 ```
 $ sudo nextcloud.occ app:list
 ```
 
-### Enable / disable apps
-
+### Enable apps
 ```
-$ sudo nextcloud.occ app:disable appname
 $ sudo nextcloud.occ app:enable appname
 ```
 
-### Update apps
+### Disable apps
+```
+$ sudo nextcloud.occ app:disable appname
+```
 
+### Update apps
 ```
 $ sudo nextcloud.occ app:update appname
 ```
 
 ### Update all apps
-
 ```
 $ sudo nextcloud.occ app:update --all
 ```
 
 ### Reset user password
-
 ```
 $ nextcloud.occ user:resetpassword USERNAME
 Enter a new password: 
@@ -70,13 +68,11 @@ $ sudo nextcloud.occ user:resetpassword admin
 ```
 
 ### Add user
-
 ```
 $ sudo nextcloud.occ user:add USERNAME
 ```
 
 ### Repair Nextcloud
-
 ```
 $ sudo nextcloud.occ maintenance:repair
 ```
