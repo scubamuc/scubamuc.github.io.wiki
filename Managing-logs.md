@@ -1,6 +1,6 @@
 # Managing Nextcloud-snap logs
 
-> **Tipp:** @scubamuc
+> **Tip:** from @scubamuc
 > 
 > Viewing logs:
 > `less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
